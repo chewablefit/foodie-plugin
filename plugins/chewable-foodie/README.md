@@ -1,6 +1,6 @@
 # Chewable Foodie
 
-Chewable Foodie connects your AI assistant to the [Foodie](https://foodie.chewable.fit)
+Chewable Foodie connects your AI assistant to the [Foodie](https://foodie.chewable.app)
 app: your recipe library, your family's weekly meal plan and your shared
 shopping list. Everything you change shows up at once in the Foodie app on
 iPhone, for everyone in your family.
@@ -51,7 +51,7 @@ A Foodie account: download Foodie for iPhone and sign in once with Apple.
 
 ## Privacy
 
-Read the [privacy policy](https://foodie.chewable.fit/privacy) and the
-[terms](https://foodie.chewable.fit/terms). You can see and disconnect connected
+Read the [privacy policy](https://foodie.chewable.app/privacy) and the
+[terms](https://foodie.chewable.app/terms). You can see and disconnect connected
 assistants at any time in the Foodie app under Settings → ChatGPT & Claude.
-Support: [foodie.chewable.fit](https://foodie.chewable.fit).
+Support: see Contact Information in the [terms](https://foodie.chewable.app/terms).

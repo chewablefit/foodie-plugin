@@ -1,6 +1,6 @@
 # Chewable Foodie for Codex, Claude and ChatGPT
 
-Use your [Foodie](https://foodie.chewable.fit) recipes, your family's meal plan
+Use your [Foodie](https://foodie.chewable.app) recipes, your family's meal plan
 and your shared shopping list from your AI assistant. Everything you change
 shows up at once in the Foodie app, for everyone in your family.
 
@@ -94,8 +94,8 @@ There is one skill for both. When you change it, bump `version` in both
 
 ## Privacy
 
-[Privacy policy](https://foodie.chewable.fit/privacy) ·
-[Terms](https://foodie.chewable.fit/terms) ·
-[Connection guide](https://foodie.chewable.fit/connect). See and disconnect
+[Privacy policy](https://foodie.chewable.app/privacy) ·
+[Terms](https://foodie.chewable.app/terms) ·
+[Connection guide](https://foodie.chewable.app/connect). See and disconnect
 connected assistants at any time in the Foodie app under Settings → ChatGPT &
 Claude.

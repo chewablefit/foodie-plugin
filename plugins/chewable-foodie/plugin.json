@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "chewable-foodie",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "description": "Your Foodie recipes, family meal plan and shared shopping list, in your assistant.",
   "author": {
-    "name": "Chewable",
-    "url": "https://foodie.chewable.fit"
+    "name": "Chewable AS",
+    "url": "https://foodie.chewable.app"
   },
-  "homepage": "https://foodie.chewable.fit/connect",
+  "homepage": "https://foodie.chewable.app/connect",
   "license": "MIT",
   "keywords": [
     "recipes",
@@ -25,15 +25,15 @@
         "displayName": "Chewable Foodie",
         "shortDescription": "Recipes, meal plans, shopping",
         "longDescription": "Chewable Foodie connects your assistant to your recipe box, your family's meal plan and your shared shopping list in the Foodie app.\n\nAsk your assistant to:\n- Find a saved recipe by name or ingredient (\"what can I make with lentils?\")\n- Plan dinners for the week from recipes you already have\n- Add a linked recipe to the shopping list, expand its ingredients, or add single items\n- Check off what you bought, or clear items you no longer need\n- Import a recipe from a link: a recipe site, an Instagram or TikTok post, or a YouTube video\n- Remember what you cooked, so the next plan does not repeat last week\n- Tell it what is in the fridge and see which recipes you can make\n- Cook step by step with timers, in a window next to the chat\n\nEverything you change shows up at once in the Foodie app on iPhone, for everyone in your family. You sign in with your Foodie account (Sign in with Apple). You can see and disconnect the connection in the Foodie app under Settings.",
-        "developerName": "Chewable",
+        "developerName": "Chewable AS",
         "category": "Productivity",
         "capabilities": [
           "Read",
           "Write"
         ],
-        "websiteURL": "https://foodie.chewable.fit",
-        "privacyPolicyURL": "https://foodie.chewable.fit/privacy",
-        "termsOfServiceURL": "https://foodie.chewable.fit/terms",
+        "websiteURL": "https://foodie.chewable.app/connect",
+        "privacyPolicyURL": "https://foodie.chewable.app/privacy",
+        "termsOfServiceURL": "https://foodie.chewable.app/terms",
         "brandColor": "#8B1538",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png",
@@ -43,7 +43,7 @@
           "What's on my shopping list?",
           "I have eggs, spinach and feta. What can I make?"
         ],
-        "supportURL": "https://github.com/chewablefit/foodie-plugin/issues"
+        "supportURL": "https://foodie.chewable.app/terms"
       },
       "review": {
         "test_cases": {
@@ -52,7 +52,7 @@
               "description": "Find saved recipes and show them",
               "prompt": "What can I make with lentils from my Foodie recipes?",
               "tools_triggered": "search_recipes, show_recipes, get_recipe",
-              "expected_behavior": "Searches the family's recipes once, finds \"Red lentil soup\", shows it as a card, and reads its ingredients and steps from get_recipe."
+              "expected_behavior": "Searches the family's recipes once, with the singular query \"lentil\", finds \"Red lentil soup\", shows it as a card, and reads its ingredients and steps from get_recipe."
             },
             {
               "description": "Plan dinners on the meal plan",
@@ -74,9 +74,9 @@
             },
             {
               "description": "Cook a recipe step by step",
-              "prompt": "Walk me through the carbonara, step by step.",
+              "prompt": "Walk me through the red lentil soup, step by step.",
               "tools_triggered": "search_recipes, get_recipe, get_cooking_step",
-              "expected_behavior": "Opens the Spaghetti carbonara recipe, or gives one step at a time on request, with a timer offered where a step names a time."
+              "expected_behavior": "Opens the Red lentil soup recipe, or gives one step at a time on request. Step 2 (fry for 5 minutes) and step 3 (simmer for 20 minutes) come with a timer."
             }
           ],
           "negative": [
@@ -98,7 +98,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Version 1.3: first public release\n\nChewable Foodie connects your assistant to your Foodie recipes, your family's meal plan and your shared shopping list.\n\n- Find saved recipes by name or ingredient and see them as cards with photos.\n- Tell it what is in your fridge and see which recipes you can make, and what is missing.\n- Plan dinners for the week, see what is planned, and take meals off the plan.\n- Add a recipe or single items to the shopping list, check off what you bought, and remove items.\n- Import a recipe from a link: a recipe site, an Instagram or TikTok post, or a YouTube video.\n- Cook step by step with timers, and rate what you cooked.\n- Edit, delete, or change the photo of your own recipes.\n\nChanges show up in the Foodie app at once, for everyone in your family. Sign in with your Foodie account. The account is made in the Foodie iPhone app.",
+        "release_notes": "Version 1.4\n\nChewable Foodie connects your assistant to your Foodie recipes, your family's meal plan and your shared shopping list. Find recipes, see what you can make with what you have, plan the week, fill and check off the shopping list, import recipes from links, and cook step by step with timers.\n\nTool annotations now match what each tool does:\n- mark_cooked is marked destructive: a rating replaces your earlier rating of the recipe.\n- set_recipe_image, plan_meal and edit_recipe are marked not idempotent: each call stores a new photo, replaces the planned meal with a new entry, or saves the recipe again.\n- Checking off shopping items writes and announces only the items whose state changes, so a repeated call changes nothing and the family gets no second notice.\n\nChanges show up in the Foodie app at once, for everyone in your family. Sign in with your Foodie account. The account is made in the Foodie iPhone app.",
         "translations": {
           "nb-NO": {
             "subtitle": "Oppskrifter, ukemeny, innkjøp",

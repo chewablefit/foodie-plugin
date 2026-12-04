@@ -2,8 +2,8 @@
   "name": "chewable",
   "description": "Chewable's plugins for Claude",
   "owner": {
-    "name": "Chewable",
-    "url": "https://foodie.chewable.fit"
+    "name": "Chewable AS",
+    "url": "https://foodie.chewable.app"
   },
   "plugins": [
     {

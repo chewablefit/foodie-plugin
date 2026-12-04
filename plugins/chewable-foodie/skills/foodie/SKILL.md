@@ -38,7 +38,8 @@ once. Treat writes as visible to other people.
 - `get_cooking_history` shows what the family cooked lately. Avoid repeating
   last week's dinners unless the user asks for them.
 - When the user says they cooked something, offer `mark_cooked`, with a
-  rating (1-5) if they give one.
+  rating (1-5) if they give one. A rating replaces the user's earlier rating
+  of that recipe, and a note given with it replaces their earlier review.
 
 ## What can I make?
 
@@ -86,6 +87,11 @@ to the shopping list once they say yes.
 3. `plan_meal` once per day and meal. It replaces what is already planned
    for that slot, so say so when a slot is taken.
 
+To take a meal off the plan, use `remove_from_meal_plan` with the planned
+meal's id from `get_meal_plan`. It deletes the meal for the whole family and
+cannot be undone. When it is not clear which meal the user means, name it, by
+day and recipe, and wait for a yes.
+
 `plan_meal` only takes saved recipes. To plan a new dish, `save_recipe`
 first, then plan the returned id.
 
@@ -121,6 +127,10 @@ first, then plan the returned id.
    Write each ingredient with its amount. If there is no recipe in the text,
    say so; never invent one.
 4. `save_recipe` with `sourceUrl`, `imageUrl` and `author` from the result.
+
+If the site blocks the fetch or the page has no recipe, say so. Ask the user
+to paste the recipe text, or to share the link to the Foodie app. Do not
+retry a call that failed on the usage limit.
 
 ## Saving recipes
 
