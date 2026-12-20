@@ -1,6 +1,6 @@
 ---
 name: foodie
-description: Use the user's Chewable Foodie recipes, family meal plan and shared shopping list. Use when the user asks what to cook, wants to plan meals for a day or week, asks about or changes their shopping or grocery list, wants to save, import, change or delete a recipe (including from a link, Instagram, TikTok or YouTube), asks what they cooked recently, asks what they can make with what they have, or wants to cook a recipe step by step.
+description: Use the user's Chewable Foodie recipes, family meal plan and shared shopping list. Use when the user asks what to cook, wants to plan meals for a day or week, asks about or changes their shopping or grocery list, wants to save, import, change or delete a recipe (including from a link, Instagram, TikTok or YouTube), wants to see, make or add to a recipe collection, asks what they cooked recently, asks what they can make with what they have, or wants to cook a recipe step by step.
 ---
 
 # Chewable Foodie
@@ -94,6 +94,29 @@ day and recipe, and wait for a yes.
 
 `plan_meal` only takes saved recipes. To plan a new dish, `save_recipe`
 first, then plan the returned id.
+
+## Collections
+
+A collection is a named set of the family's recipes, such as "Weeknight
+dinners". Everyone in the family sees it in the app.
+
+- `get_collections` returns every collection with the recipes in it, in the
+  collection's own order. Call it when the user names a collection, and
+  before you save to one. Collections have no widget: use `show_recipes` with
+  the recipe ids when the user wants cards.
+- To plan from a collection: `get_collections`, choose from its recipes, then
+  plan as usual (`get_meal_plan`, propose, wait for a yes, `plan_meal` per
+  meal).
+- `save_collection` makes a collection when the family has none with that
+  name, then adds the recipes that are not in it yet. It takes at most 50
+  recipe ids a call; get them from `search_recipes`. The name must match an
+  existing collection exactly, apart from letter case, or a new collection is
+  made: read `get_collections` first and reuse the name as it is written.
+- It only adds. A recipe already in the collection is counted in `alreadyIn`,
+  an id the family cannot see in `notFound`, and a repeat changes nothing. A
+  `description` is used only when the collection is new.
+- Taking a recipe out of a collection, renaming a collection and deleting one
+  are done in the Foodie app. Say so; no tool does them.
 
 ## Shopping list
 

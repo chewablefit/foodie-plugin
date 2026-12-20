@@ -3,7 +3,7 @@
   "name": "io.github.ggi3201/foodie",
   "title": "Chewable Foodie",
   "description": "Your recipes, family meal plan and shopping list from Foodie, in ChatGPT, Claude and Codex.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "websiteUrl": "https://foodie.chewable.app/connect",
   "repository": {
     "url": "https://github.com/chewablefit/foodie-plugin",

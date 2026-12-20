@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "chewable-foodie",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Your Foodie recipes, family meal plan and shared shopping list, in your assistant.",
   "author": {
     "name": "Chewable AS",
@@ -98,7 +98,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "Version 1.4\n\nChewable Foodie connects your assistant to your Foodie recipes, your family's meal plan and your shared shopping list. Find recipes, see what you can make with what you have, plan the week, fill and check off the shopping list, import recipes from links, and cook step by step with timers.\n\nTool annotations now match what each tool does:\n- mark_cooked is marked destructive: a rating replaces your earlier rating of the recipe.\n- set_recipe_image, plan_meal and edit_recipe are marked not idempotent: each call stores a new photo, replaces the planned meal with a new entry, or saves the recipe again.\n- Checking off shopping items writes and announces only the items whose state changes, so a repeated call changes nothing and the family gets no second notice.\n\nChanges show up in the Foodie app at once, for everyone in your family. Sign in with your Foodie account. The account is made in the Foodie iPhone app.",
+        "release_notes": "Version 1.5\n\nChewable Foodie connects your assistant to your Foodie recipes, your family's meal plan and your shared shopping list. Find recipes, see what you can make with what you have, plan the week, fill and check off the shopping list, import recipes from links, and cook step by step with timers.\n\nNew in 1.5: recipe collections. Your assistant can read your collections and the recipes in them, make a new collection, and add recipes to one.\n\nTool annotations now match what each tool does:\n- mark_cooked is marked destructive: a rating replaces your earlier rating of the recipe.\n- set_recipe_image, plan_meal and edit_recipe are marked not idempotent: each call stores a new photo, replaces the planned meal with a new entry, or saves the recipe again.\n- Checking off shopping items writes and announces only the items whose state changes, so a repeated call changes nothing and the family gets no second notice.\n\nChanges show up in the Foodie app at once, for everyone in your family. Sign in with your Foodie account. The account is made in the Foodie iPhone app.",
         "translations": {
           "nb-NO": {
             "subtitle": "Oppskrifter, ukemeny, innkjøp",
